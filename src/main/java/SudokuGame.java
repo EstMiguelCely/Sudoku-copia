@@ -24,7 +24,7 @@ public class SudokuGame {
     }
     public static void newGame() {
         if (partidas == null) 
-            partidas = new ColaEnlazada<Sudoku>();
+            partidas = new ColaEnlazada<>();
         Sudoku sudo = new Sudoku();
         sudo.iniciarNuevoJuego();       
     }
